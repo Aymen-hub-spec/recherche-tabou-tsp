@@ -1,0 +1,6 @@
+{
+  "name": "Recherche Tabou · TSP 2-opt",
+  "description": "Démonstrateur interactif de la Recherche Tabou et du voisinage 2-opt appliqués au Problème du Voyageur de Commerce (TSP) sur graphe 2D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
